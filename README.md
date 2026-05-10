@@ -7,7 +7,8 @@ Projeto Java simples desenvolvido para o desafio da DIO, usando Programacao Orie
 Coloque o arquivo PNG do seu diagrama neste caminho:
 
 ```text
-docs/diagrama-iphone.png
+![Uploading mermaid-diagram.png…]()
+
 ```
 
 Depois que a imagem estiver no repositorio, ela aparecera aqui:
